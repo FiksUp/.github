@@ -9,19 +9,19 @@ Voor zzp’ers, teams, bedrijven, stichtingen, verenigingen en mensen met een ei
 
 <p><a href="mailto:info@fiksup.nl"><img src="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/knop-mail.svg" alt="Mail ons"></a>&nbsp; <a href="https://www.fiksup.nl/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/knop-site-donker.svg"><img src="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/knop-site-licht.svg" alt="Bekijk fiksup.nl"></picture></a></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/kop-wat-je-krijgt-donker.svg"><img src="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/kop-wat-je-krijgt-licht.svg" alt="Wat je krijgt" width="100%" height="32"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/titel-wat-je-krijgt-donker.svg"><img src="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/titel-wat-je-krijgt-licht.svg" alt="Wat je krijgt" width="100%" height="32"></picture></h3>
 
 - Een website op je eigen domein en in je eigen huisstijl.
 - Een CMS waarin je zelf je teksten en foto’s aanpast, zonder technische kennis.
 - Een dashboard met je aanvragen, klussen, offertes, facturen en planning op één plek.
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/kop-zo-gaat-het-donker.svg"><img src="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/kop-zo-gaat-het-licht.svg" alt="Zo gaat het" width="100%" height="32"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/titel-zo-gaat-het-donker.svg"><img src="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/titel-zo-gaat-het-licht.svg" alt="Zo gaat het" width="100%" height="32"></picture></h3>
 
 - Je vertelt ons hoe je werkt en wat je nodig hebt.
 - Wij maken je site, en hij gaat pas online als jij tevreden bent.
 - Daarna pas je zelf aan wat je wilt en zorgen wij voor de techniek.
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/kop-even-kennismaken-donker.svg"><img src="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/kop-even-kennismaken-licht.svg" alt="Even kennismaken" width="100%" height="32"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/titel-even-kennismaken-donker.svg"><img src="https://raw.githubusercontent.com/FiksUp/.github/main/profile/design/titel-even-kennismaken-licht.svg" alt="Even kennismaken" width="100%" height="32"></picture></h3>
 
 Vertel ons kort wat je doet via [info@fiksup.nl](mailto:info@fiksup.nl) of [fiksup.nl/contact](https://www.fiksup.nl/contact), of volg ons.
 
