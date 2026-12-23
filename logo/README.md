@@ -6,27 +6,27 @@ De officiële logo's van [FiksUp](https://www.fiksup.nl/), met een transparante 
 
 ## Logo
 
-![Het FiksUp logo in vijf kleuren: primair, navy, zwart, donker en wit](fiksup-logo-kleuren.png)
+![Het FiksUp logo in vijf kleuren: primair, navy, zwart, donker en wit](fiksup-logo-kleuren.svg)
 
 | Kleur | Gebruik op | Download |
 |:--|:--|:--|
-| Primair | Wit en lichtgrijs | [SVG](svg/fiksup-logo-horizontaal-primair.svg), [PNG](png/fiksup-logo-horizontaal-primair-1950x512.png) |
-| Donker | Navy en zwart | [SVG](svg/fiksup-logo-horizontaal-donker.svg), [PNG](png/fiksup-logo-horizontaal-donker-1950x512.png) |
-| Wit | Groen, donkere kleuren en foto’s | [SVG](svg/fiksup-logo-horizontaal-wit.svg), [PNG](png/fiksup-logo-horizontaal-wit-1950x512.png) |
-| Navy | Wit en lichtgrijs, in één kleur | [SVG](svg/fiksup-logo-horizontaal-navy.svg), [PNG](png/fiksup-logo-horizontaal-navy-1950x512.png) |
-| Zwart | Drukwerk in één kleur | [SVG](svg/fiksup-logo-horizontaal-zwart.svg), [PNG](png/fiksup-logo-horizontaal-zwart-1950x512.png) |
+| Primair | Wit en lichtgrijs | [SVG](svg/fiksup-logo-horizontaal-primair.svg), [PNG](png/fiksup-logo-horizontaal-primair-3840x1008.png) |
+| Donker | Navy en zwart | [SVG](svg/fiksup-logo-horizontaal-donker.svg), [PNG](png/fiksup-logo-horizontaal-donker-3840x1008.png) |
+| Wit | Groen, donkere kleuren en foto’s | [SVG](svg/fiksup-logo-horizontaal-wit.svg), [PNG](png/fiksup-logo-horizontaal-wit-3840x1008.png) |
+| Navy | Wit en lichtgrijs, in één kleur | [SVG](svg/fiksup-logo-horizontaal-navy.svg), [PNG](png/fiksup-logo-horizontaal-navy-3840x1008.png) |
+| Zwart | Drukwerk in één kleur | [SVG](svg/fiksup-logo-horizontaal-zwart.svg), [PNG](png/fiksup-logo-horizontaal-zwart-3840x1008.png) |
 
 ## Beeldmerk
 
-![Het FiksUp beeldmerk in acht kleuren: primair, donker, wit, navy, zwart, groen, donkergroen en staalblauw](fiksup-beeldmerk-kleuren.png)
+![Het FiksUp beeldmerk in acht kleuren: primair, donker, wit, navy, zwart, groen, donkergroen en staalblauw](fiksup-beeldmerk-kleuren.svg)
 
 | Kleur | Gebruik op | Download |
 |:--|:--|:--|
-| Primair | Wit en lichtgrijs | [SVG](svg/fiksup-beeldmerk-primair.svg), [PNG](png/fiksup-beeldmerk-primair-1024x1024.png) |
-| Donker | Navy en zwart | [SVG](svg/fiksup-beeldmerk-donker.svg), [PNG](png/fiksup-beeldmerk-donker-1024x1024.png) |
-| Wit | Groen, donkere kleuren en foto’s | [SVG](svg/fiksup-beeldmerk-wit.svg), [PNG](png/fiksup-beeldmerk-wit-1024x1024.png) |
-| Navy | Wit en lichtgrijs, in één kleur | [SVG](svg/fiksup-beeldmerk-navy.svg), [PNG](png/fiksup-beeldmerk-navy-1024x1024.png) |
-| Zwart | Drukwerk in één kleur | [SVG](svg/fiksup-beeldmerk-zwart.svg), [PNG](png/fiksup-beeldmerk-zwart-1024x1024.png) |
-| Groen | Licht en zwart, in één kleur | [SVG](svg/fiksup-beeldmerk-teal.svg), [PNG](png/fiksup-beeldmerk-teal-1024x1024.png) |
-| Donkergroen | Wit en lichtgrijs | [SVG](svg/fiksup-beeldmerk-donkerteal.svg), [PNG](png/fiksup-beeldmerk-donkerteal-1024x1024.png) |
-| Staalblauw | Licht, navy en zwart | [SVG](svg/fiksup-beeldmerk-slate.svg), [PNG](png/fiksup-beeldmerk-slate-1024x1024.png) |
+| Primair | Wit en lichtgrijs | [SVG](svg/fiksup-beeldmerk-primair.svg), [PNG](png/fiksup-beeldmerk-primair-3840x3840.png) |
+| Donker | Navy en zwart | [SVG](svg/fiksup-beeldmerk-donker.svg), [PNG](png/fiksup-beeldmerk-donker-3840x3840.png) |
+| Wit | Groen, donkere kleuren en foto’s | [SVG](svg/fiksup-beeldmerk-wit.svg), [PNG](png/fiksup-beeldmerk-wit-3840x3840.png) |
+| Navy | Wit en lichtgrijs, in één kleur | [SVG](svg/fiksup-beeldmerk-navy.svg), [PNG](png/fiksup-beeldmerk-navy-3840x3840.png) |
+| Zwart | Drukwerk in één kleur | [SVG](svg/fiksup-beeldmerk-zwart.svg), [PNG](png/fiksup-beeldmerk-zwart-3840x3840.png) |
+| Groen | Licht en zwart, in één kleur | [SVG](svg/fiksup-beeldmerk-teal.svg), [PNG](png/fiksup-beeldmerk-teal-3840x3840.png) |
+| Donkergroen | Wit en lichtgrijs | [SVG](svg/fiksup-beeldmerk-donkerteal.svg), [PNG](png/fiksup-beeldmerk-donkerteal-3840x3840.png) |
+| Staalblauw | Licht, navy en zwart | [SVG](svg/fiksup-beeldmerk-slate.svg), [PNG](png/fiksup-beeldmerk-slate-3840x3840.png) |
