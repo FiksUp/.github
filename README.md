@@ -5,6 +5,9 @@ This repository is public. It holds the [profile page](https://github.com/FiksUp
 | File | Used for |
 |:--|:--|
 | [`profile/README.md`](profile/README.md) | The organization page, in Dutch |
+| [`profile/logo-wit.png`](profile/logo-wit.png) | The profile picture of the organization |
+| [`profile/design/`](profile/design) | Banner, headings, buttons and links, with a light and a dark version where the colour differs |
+| [`logo/`](logo) | The official logos anyone may download, as SVG and PNG |
 | [`SUPPORT.md`](SUPPORT.md) and [`SECURITY.md`](SECURITY.md) | How to get help and how to report a vulnerability |
 | [`.github/pull_request_template.md`](.github/pull_request_template.md) | Every pull request |
 | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) | Every issue: bug, feature or task |
