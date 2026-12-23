@@ -1,0 +1,23 @@
+name: Feature
+description: Something new, or an improvement to what is there
+type: Feature
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: Who needs it, and why
+      placeholder: As a …, I want …, so that …
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Done when
+      description: What you can check to know it works
+      placeholder: "- [ ] …"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Design, links or limits

@@ -1,0 +1,31 @@
+name: Bug
+description: Something does not work the way it should
+type: Bug
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What goes wrong
+      description: What happens, and what did you expect? Leave out passwords and personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to …
+        2. Click …
+        3. …
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: Environment, version, browser or device
+      placeholder: Production, Chrome on Windows
+  - type: textarea
+    id: extra
+    attributes:
+      label: Logs or screenshots

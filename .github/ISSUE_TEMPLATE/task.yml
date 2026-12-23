@@ -1,0 +1,17 @@
+name: Task
+description: Work that has to be done, such as maintenance, docs or research
+type: Task
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What needs to happen
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Done when
+      placeholder: "- [ ] …"
+    validations:
+      required: true
